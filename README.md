@@ -1,0 +1,1 @@
+# idle-ragdoll-fight-game-policy
